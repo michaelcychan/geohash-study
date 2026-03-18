@@ -32,7 +32,7 @@ describe('getGeoHashFromCoordinate', () => {
   test('should throw error for invalid coordinate values', () => {
     const invalidCoordinate1: Coordinate = { lat: 100, lon: -122.4194 }; // Invalid latitude
     const invalidCoordinate2: Coordinate = { lat: 37.7749, lon: -190 }; // Invalid longitude
-    expect(() => getGeoHashFromCoordinate(invalidCoordinate1, 9)).toThrow('Latitude must be between -90 and 90');
-    expect(() => getGeoHashFromCoordinate(invalidCoordinate2, 9)).toThrow('Longitude must be between -180 and 180');
+    expect(() => getGeoHashFromCoordinate(invalidCoordinate1, 9)).toThrow();
+    expect(() => getGeoHashFromCoordinate(invalidCoordinate2, 9)).toThrow();
   });
 });

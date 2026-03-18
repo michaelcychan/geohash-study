@@ -1,6 +1,5 @@
-import type { Bit, GeoHashByte, TwoByteTuple } from "../types/bytes";
+import type { Bit } from "../types/bytes";
 import type { Coordinate } from "../types/coordinate";
-import { buildGeoHashBytesFromBts } from "./buildGeoHashBytesFromBts";
 import { byteInterweave } from "./byteInterweave";
 
 

@@ -1,6 +1,5 @@
 import type { Bit, GeoHashByte } from "../types/bytes";
 
-
 export const buildGeoHashBytesFromBts = (bits: Bit[]): GeoHashByte[] => {
   if (bits.length < 5) {
     return [];
